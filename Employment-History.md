@@ -1,4 +1,4 @@
-Aug 2018-Present: Care Worker (Helping Hand Aged Care)
+Aug 2018-Present: Care Worker (Helping Hand Aged Care)<br>
 North Adelaide, South Australia
 
 * Carrying out nursing plans in accordance to instructions
