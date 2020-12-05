@@ -1,4 +1,4 @@
-# Art of Innovation
+
 ## 10 Tips on “art of the start” by Guy Kawasaki
 ### Trigger innovation in business:
 
